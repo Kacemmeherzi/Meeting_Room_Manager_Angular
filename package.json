@@ -40,6 +40,9 @@
     "karma-jasmine-html-reporter": "~2.1.0",
     "typescript": "~5.3.2"
   },
+  "overrides": {
+    "domutils": "4.1.0"
+  },
   "description": "This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.2.2.",
   "main": "index.js",
   "author": "",
