@@ -42,7 +42,10 @@
   },
   "overrides": {
     "css-select": "7.0.0",
-    "domutils": "4.1.0"
+    "domutils": "4.1.0",
+    "@angular-devkit/build-angular": {
+      "webpack-dev-middleware": "7.4.6"
+    }
   },
   "description": "This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.2.2.",
   "main": "index.js",
